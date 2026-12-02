@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --job-name=freefall_scaling
-#SBATCH --account=YOUR_ACCOUNT_HERE
+#SBATCH --account=compfor203f26s001_clas
 #SBATCH --partition=standard
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
