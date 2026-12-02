@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+free_fall_results.csv
+.DS_Store
