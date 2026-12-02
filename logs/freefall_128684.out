@@ -1,0 +1,19 @@
+[Cores= 1] | Trial=1Total=276.3729s | Setup=0.0175s | Compute=276.0828s | I/O=0.2725s
+[Cores= 1] | Trial=2Total=276.3128s | Setup=0.0175s | Compute=276.0012s | I/O=0.2941s
+[Cores= 1] | Trial=3Total=276.2996s | Setup=0.0175s | Compute=275.9978s | I/O=0.2843s
+[Cores= 2] | Trial=1Total=167.1485s | Setup=0.0174s | Compute=166.8526s | I/O=0.2784s
+[Cores= 2] | Trial=2Total=155.5714s | Setup=0.0180s | Compute=155.2720s | I/O=0.2814s
+[Cores= 2] | Trial=3Total=154.8512s | Setup=0.0179s | Compute=154.5529s | I/O=0.2803s
+[Cores= 4] | Trial=1Total=102.5976s | Setup=0.0179s | Compute=102.3038s | I/O=0.2759s
+[Cores= 4] | Trial=2Total=93.5700s | Setup=0.0173s | Compute=93.2722s | I/O=0.2806s
+[Cores= 4] | Trial=3Total=93.3798s | Setup=0.0174s | Compute=93.0904s | I/O=0.2720s
+[Cores= 8] | Trial=1Total=46.9518s | Setup=0.0175s | Compute=46.6538s | I/O=0.2804s
+[Cores= 8] | Trial=2Total=46.9708s | Setup=0.0173s | Compute=46.6783s | I/O=0.2753s
+[Cores= 8] | Trial=3Total=46.8929s | Setup=0.0175s | Compute=46.5967s | I/O=0.2787s
+[Cores=16] | Trial=1Total=24.6133s | Setup=0.0175s | Compute=24.2837s | I/O=0.3120s
+[Cores=16] | Trial=2Total=23.7332s | Setup=0.0178s | Compute=23.4128s | I/O=0.3027s
+[Cores=16] | Trial=3Total=23.7175s | Setup=0.0178s | Compute=23.3889s | I/O=0.3108s
+[Cores=32] | Trial=1Total=12.6080s | Setup=0.0173s | Compute=12.2795s | I/O=0.3112s
+[Cores=32] | Trial=2Total=12.7595s | Setup=0.0177s | Compute=12.4422s | I/O=0.2996s
+[Cores=32] | Trial=3Total=14.0634s | Setup=0.0179s | Compute=13.7436s | I/O=0.3018s
+Done! Job ID: 128684

@@ -1,0 +1,5 @@
+JobID                     JobName                   Account  Partition  AllocCPUS      State    Elapsed     MaxRSS 
+------------ -------------------- ------------------------- ---------- ---------- ---------- ---------- ---------- 
+128684           freefall_scaling   compfor203f26s001_class   standard         32  COMPLETED   00:30:51            
+128684.batch                batch   compfor203f26s001_class                    32  COMPLETED   00:30:51    305960K 
+128684.exte+               extern   compfor203f26s001_class                    32  COMPLETED   00:30:51            

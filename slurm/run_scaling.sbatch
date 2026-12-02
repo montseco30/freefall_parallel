@@ -1,12 +1,12 @@
 #!/bin/bash
 #SBATCH --job-name=freefall_scaling
-#SBATCH --account=compfor203f26s001_clas
+#SBATCH --account=compfor203f26s001_class
 #SBATCH --partition=standard
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=32
 #SBATCH --mem=4G
-#SBATCH --time=00:25:00
+#SBATCH --time=00:35:00
 #SBATCH --output=logs/freefall_%j.out
 
 module purge
